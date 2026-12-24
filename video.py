@@ -2,7 +2,7 @@
 import os, time, requests
 
 BASE = "https://ysc666.xyz"
-HEADERS = {"Authorization": f"Bearer {os.environ['FENGLING_API_KEY']}"}
+HEADERS = {"Authorization": f"Bearer {os.environ['YSCROUTER_API_KEY']}"}
 
 def check(r):
     if not r.ok:

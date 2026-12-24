@@ -2,7 +2,7 @@ import { writeFile } from "node:fs/promises";
 
 const BASE = "https://ysc666.xyz";
 const headers = {
-  Authorization: `Bearer ${process.env.FENGLING_API_KEY}`,
+  Authorization: `Bearer ${process.env.YSCROUTER_API_KEY}`,
   "Content-Type": "application/json",
 };
 

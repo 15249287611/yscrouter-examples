@@ -4,7 +4,7 @@ from openai import OpenAI
 
 client = OpenAI(
     base_url="https://ysc666.xyz/v1",
-    api_key=os.environ["FENGLING_API_KEY"],
+    api_key=os.environ["YSCROUTER_API_KEY"],
     max_retries=0,
 )
 
