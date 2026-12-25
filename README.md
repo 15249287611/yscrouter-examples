@@ -112,7 +112,7 @@ print(image.data[0].url)
 
 That is `image.py`; it costs $0.0259. `max_retries=0` matters: a request that timed out may still be running, and a retry is charged again.
 
-For 4K or several images, use the background version, so a dropped connection doesn't lose the result: `python image_async.py "A lighthouse at dawn"` ($0.0573).
+For 4K, several images, or a slow model (`moss-image` takes about 3 minutes, `banana-pro` about 1.5), use the background version, so a dropped connection doesn't lose the result: `python image_async.py "A lighthouse at dawn"` ($0.0573).
 
 ## Which model should I use?
 
@@ -122,7 +122,7 @@ For 4K or several images, use the background version, so a dropped connection do
 | Very short clips, from 2 s | `wan3` | $0.146 |
 | Long single shots, up to 45 s | `wan4` | $0.18 |
 | 4K, or up to 30 reference images | `seedance-2.5` | $0.279 |
-| The newest Seedance, up to 4K | `seedance-2.6` | $0.364 |
+| The newest Seedance, up to 4K | `seedance-2.6` | $0.315 |
 
 Prices were checked on 2026-12-25 and can change. The [price list](https://ysc666.xyz/en/model-api/) is always current and covers all 19 models.
 
